@@ -5,7 +5,7 @@
 | 항목 | 값 |
 |---|---|
 | 원본 | `src/parts/{style.css, body.html, app.js}` + `src/assemble.py` → `src/index.html` (엘루 WebP 로고 data URI 주입, DEMO/PRO 섹션은 `<!--DEMO-ONLY-->` / `<!--PRO-ONLY-->` HTML 마커와 `//<DEMO-ONLY>` JS 마커, `{{DEMO}}` 토큰) |
-| 빌드 | `python3 src/assemble.py && python3 build.py` → `dist/pro/index.html`(정식판 80.8KB) · `dist/demo/index.html`(체험판 91.2KB) / `--check` 정적 검사 (형제 링크 34) |
+| 빌드 | `python3 src/assemble.py && python3 build.py` → `dist/pro/index.html`(정식판 94,278B) · `dist/demo/index.html`(체험판 108,046B) / `--check` 정적 검사 (형제 링크 34) |
 | 판매용 zip | `python3 tools/make_guide_pdf.py && python3 package.py` → `dist/판매용/CareGuideKit_v1.0.zip` (154,480B: index.html == dist/pro + 사용안내.txt + 사용안내.pdf) |
 | QA | `LD_LIBRARY_PATH=/workspace/.pwlibs python3 tests/qa.py` → **134/134** · `tests/qa_report.json` |
 | 실서버 | `LD_LIBRARY_PATH=/workspace/.pwlibs python3 tests/live_check.py` → https://lightpia74.github.io/careguide/ |
